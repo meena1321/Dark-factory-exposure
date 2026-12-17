@@ -194,7 +194,7 @@ InstaBox factory, verified live 15 Dec 2026 (~18:45–19:05 IST):
   scale) — the first Checker FAIL, so review-recovery finally ran.
   Builder fixed from Checker evidence alone (AC-3 bitmask
   propagation, structural caching, lazy pruning) across `77e7278`,
-  `c4c5fb5`, `abdb035`, `b2d8257`, `ae06e65`; Checker FAILed twice
+  `c4c5fb5`, `abdb035`, `b2d8257`, `ae06e65`; Checker FAILed three times
   more on scale/cache defects before the fix held. Infrastructure
   pauses only: InstaBox cooldown (~2h), seat quota reset (~2h),
   second cooldown (~2h); each time the daemon was restarted and
@@ -204,7 +204,7 @@ InstaBox factory, verified live 15 Dec 2026 (~18:45–19:05 IST):
   Independently re-verified outside the room in isolated mode:
   stage 1 pass 8/8, stage 2 pass 12/12, stage 3 pass 6/6, claimed
   stage 3, share 1.0, 0 leaks / 0 fabrications (stage-4 probe fails
-  as expected). Review-recovery is now tested and works: three
+  as expected). Review-recovery is now tested and works: four
   FAIL→fix cycles, all inside the room.
 - Stage 4 dispatched 16 Dec 07:01 IST; Planner split into `#7`
   (implement + Dockerfile) and `#8` (RUN.md + stage 1–4 harness
